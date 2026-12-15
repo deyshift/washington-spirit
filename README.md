@@ -1,19 +1,13 @@
-# Washington Spirit 2027 Calendar
+# Washington Spirit 2027 Schedule
 
-All 30 Washington Spirit 2027 NWSL regular-season matches, with kickoff times (ET), venues, and where to watch.
+![Washington Spirit 2027 schedule](spirit-2027-schedule.png)
 
-**Subscribe URL:**
+## Add it to your calendar
 
-```
-https://raw.githubusercontent.com/deyshift/washington-spirit/main/spirit-2027.ics
-```
+**[Download spirit-2027.ics](https://raw.githubusercontent.com/deyshift/washington-spirit/main/spirit-2027.ics)**: all 30 matches with kickoff times (ET), venues and where to watch, plus a 1-hour reminder.
 
-Subscribing (rather than importing) means your calendar picks up updates automatically when TBD times are announced or matches move.
+- **iPhone:** Open the link in Safari, then tap **Add All**.
+- **Google Calendar:** Download the file, then go to Settings → Import & export → Import.
+- **Outlook / Mac Calendar:** Download the file and open it.
 
-- **iPhone:** Settings → Calendar → Accounts → Add Account → Other → Add Subscribed Calendar → paste the URL
-- **Google Calendar (desktop):** Other calendars → + → From URL → paste the URL
-- **Outlook:** Add calendar → Subscribe from web → paste the URL
-
-Or download `spirit-2027.ics` and import it once.
-
-Times and broadcasts are from the club and league announcements and are subject to change. Unofficial; not affiliated with the Washington Spirit or NWSL.
+Times and broadcasts are from the club and league announcements and are subject to change. Aug 7 at Kansas City and Aug 21 at Gotham don't have kickoff times yet. This is an unofficial fan-made schedule and isn't affiliated with the Washington Spirit or the NWSL.
