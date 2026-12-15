@@ -1,0 +1,496 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Washington Spirit 2027 Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Washington Spirit 2027
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:spirit-2027-01@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270211T220000
+DTEND;TZID=America/New_York:20270212T000000
+SUMMARY:Spirit @ Angel City FC
+LOCATION:BMO Stadium\, Los Angeles\, CA
+DESCRIPTION:NWSL Match 1 of 30 (Away)\nWhere to watch: ESPN2\nSeason opener
+ \nTimes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Angel City FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-02@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270220T204500
+DTEND;TZID=America/New_York:20270220T224500
+SUMMARY:Spirit @ Seattle Reign FC
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:NWSL Match 2 of 30 (Away)\nWhere to watch: ION\nTimes subject t
+ o change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Seattle Reign FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-03@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270312T200000
+DTEND;TZID=America/New_York:20270312T220000
+SUMMARY:Spirit vs Gotham FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 3 of 30 (Home)\nWhere to watch: Prime Video\nHome op
+ ener\nTimes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Gotham FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-04@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270320T183000
+DTEND;TZID=America/New_York:20270320T203000
+SUMMARY:Spirit @ Racing Louisville FC
+LOCATION:Lynn Family Stadium\, Louisville\, KY
+DESCRIPTION:NWSL Match 4 of 30 (Away)\nWhere to watch: ION\nTimes subject t
+ o change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Racing Louisville FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-05@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270327T120000
+DTEND;TZID=America/New_York:20270327T140000
+SUMMARY:Spirit vs Bay FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 5 of 30 (Home)\nWhere to watch: ESPN2\nTimes subject
+  to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Bay FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-06@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270331T180000
+DTEND;TZID=America/New_York:20270331T200000
+SUMMARY:Spirit vs Utah Royals FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 6 of 30 (Home)\nWhere to watch: CBS Sports Network\n
+ Times subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Utah Royals FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-07@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270404T160000
+DTEND;TZID=America/New_York:20270404T180000
+SUMMARY:Spirit @ Portland Thorns FC
+LOCATION:Providence Park\, Portland\, OR
+DESCRIPTION:NWSL Match 7 of 30 (Away)\nWhere to watch: CBS\, Paramount+\nTi
+ mes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Portland Thorns FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-08@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270410T204500
+DTEND;TZID=America/New_York:20270410T224500
+SUMMARY:Spirit @ Denver Summit FC
+LOCATION:Centennial Stadium\, Centennial\, CO
+DESCRIPTION:NWSL Match 8 of 30 (Away)\nWhere to watch: ION\nTimes subject t
+ o change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Denver Summit FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-09@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270430T200000
+DTEND;TZID=America/New_York:20270430T220000
+SUMMARY:Spirit vs Chicago Stars FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 9 of 30 (Home)\nWhere to watch: Prime Video\nTimes s
+ ubject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Chicago Stars FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-10@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270504T210000
+DTEND;TZID=America/New_York:20270504T230000
+SUMMARY:Spirit @ Utah Royals FC
+LOCATION:America First Field\, Sandy\, UT
+DESCRIPTION:NWSL Match 10 of 30 (Away)\nWhere to watch: NWSL+\nTimes subjec
+ t to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Utah Royals FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-11@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270508T183000
+DTEND;TZID=America/New_York:20270508T203000
+SUMMARY:Spirit @ Orlando Pride
+LOCATION:Inter&Co Stadium\, Orlando\, FL
+DESCRIPTION:NWSL Match 11 of 30 (Away)\nWhere to watch: ION\nTimes subject 
+ to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Orlando Pride
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-12@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270514T200000
+DTEND;TZID=America/New_York:20270514T220000
+SUMMARY:Spirit vs Kansas City Current
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 12 of 30 (Home)\nWhere to watch: Prime Video\nTimes 
+ subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Kansas City Current
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-13@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270519T200000
+DTEND;TZID=America/New_York:20270519T220000
+SUMMARY:Spirit vs Racing Louisville FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 13 of 30 (Home)\nWhere to watch: CBS Sports Network\
+ nTimes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Racing Louisville FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-14@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270523T150000
+DTEND;TZID=America/New_York:20270523T170000
+SUMMARY:Spirit @ Boston Legacy FC
+LOCATION:Centreville Bank Stadium\, Pawtucket\, RI
+DESCRIPTION:NWSL Match 14 of 30 (Away)\nWhere to watch: CBS Sports Network\
+ nTimes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Boston Legacy FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-15@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270529T130000
+DTEND;TZID=America/New_York:20270529T150000
+SUMMARY:Spirit vs Angel City FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 15 of 30 (Home)\nWhere to watch: CBS\, Paramount+\nT
+ imes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Angel City FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-16@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270602T200000
+DTEND;TZID=America/New_York:20270602T220000
+SUMMARY:Spirit @ Chicago Stars FC
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston\, IL
+DESCRIPTION:NWSL Match 16 of 30 (Away)\nWhere to watch: CBS Sports Network\
+ nTimes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Chicago Stars FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-17@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270606T160000
+DTEND;TZID=America/New_York:20270606T180000
+SUMMARY:Spirit vs Houston Dash
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 17 of 30 (Home)\nWhere to watch: NWSL+\nTimes subjec
+ t to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Houston Dash
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-18@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270731T130000
+DTEND;TZID=America/New_York:20270731T150000
+SUMMARY:Spirit vs Denver Summit FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 18 of 30 (Home)\nWhere to watch: CBS\, Paramount+\nT
+ imes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Denver Summit FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-19@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Spirit @ Kansas City Current (time TBD)
+LOCATION:Venue TBD
+DESCRIPTION:NWSL Match 19 of 30 (Away)\nWhere to watch: TBD\nKickoff time T
+ BD — check washingtonspirit.com\nTimes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-20@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270813T200000
+DTEND;TZID=America/New_York:20270813T220000
+SUMMARY:Spirit vs North Carolina Courage
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 20 of 30 (Home)\nWhere to watch: Prime Video\nTimes 
+ subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs North Carolina Courage
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-21@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Spirit @ Gotham FC (time TBD)
+LOCATION:Venue TBD
+DESCRIPTION:NWSL Match 21 of 30 (Away)\nWhere to watch: CBS Sports Network\
+ nKickoff time TBD — check washingtonspirit.com\nRivalry Week\nTimes subje
+ ct to change.
+CATEGORIES:NWSL,Washington Spirit
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-22@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270829T160000
+DTEND;TZID=America/New_York:20270829T180000
+SUMMARY:Spirit vs Orlando Pride
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 22 of 30 (Home)\nWhere to watch: CBS\, Paramount+\nT
+ imes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Orlando Pride
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-23@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270905T160000
+DTEND;TZID=America/New_York:20270905T180000
+SUMMARY:Spirit vs Portland Thorns FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 23 of 30 (Home)\nWhere to watch: CBS\, Paramount+\nT
+ imes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Portland Thorns FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-24@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270912T210000
+DTEND;TZID=America/New_York:20270912T230000
+SUMMARY:Spirit @ San Diego Wave FC
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+DESCRIPTION:NWSL Match 24 of 30 (Away)\nWhere to watch: NWSL+\nTimes subjec
+ t to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ San Diego Wave FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-25@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270919T153000
+DTEND;TZID=America/New_York:20270919T173000
+SUMMARY:Spirit @ North Carolina Courage
+LOCATION:First Horizon Stadium\, Cary\, NC
+DESCRIPTION:NWSL Match 25 of 30 (Away)\nWhere to watch: ESPN\nTimes subject
+  to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ North Carolina Courage
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-26@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20270924T200000
+DTEND;TZID=America/New_York:20270924T220000
+SUMMARY:Spirit vs Seattle Reign FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 26 of 30 (Home)\nWhere to watch: Prime Video\nTimes 
+ subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Seattle Reign FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-27@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20271002T204500
+DTEND;TZID=America/New_York:20271002T224500
+SUMMARY:Spirit @ Bay FC
+LOCATION:PayPal Park\, San Jose\, CA
+DESCRIPTION:NWSL Match 27 of 30 (Away)\nWhere to watch: ION\nTimes subject 
+ to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Bay FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-28@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20271016T123000
+DTEND;TZID=America/New_York:20271016T143000
+SUMMARY:Spirit vs San Diego Wave FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 28 of 30 (Home)\nWhere to watch: CBS\, Paramount+\nT
+ imes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs San Diego Wave FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-29@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20271023T160000
+DTEND;TZID=America/New_York:20271023T180000
+SUMMARY:Spirit vs Boston Legacy FC
+LOCATION:Audi Field\, 100 Potomac Ave SW\, Washington\, DC
+DESCRIPTION:NWSL Match 29 of 30 (Home)\nWhere to watch: NWSL+\nTimes subjec
+ t to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit vs Boston Legacy FC
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-2027-30@spirit2027-schedule
+DTSTAMP:20261215T161500Z
+DTSTART;TZID=America/New_York:20271031T150000
+DTEND;TZID=America/New_York:20271031T170000
+SUMMARY:Spirit @ Houston Dash
+LOCATION:Shell Energy Stadium\, Houston\, TX
+DESCRIPTION:NWSL Match 30 of 30 (Away)\nWhere to watch: ESPN\nDecision Day\
+ nTimes subject to change.
+CATEGORIES:NWSL,Washington Spirit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spirit @ Houston Dash
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
