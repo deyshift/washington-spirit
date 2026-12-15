@@ -15,6 +15,10 @@
   .sub{color:#9fb3ab;font-size:15px;margin:0 0 20px}
   .btn{display:block;text-align:center;background:#0F7A5C;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px;border-radius:10px}
   .btn:active{background:#0c6249}
+  .btns{display:flex;gap:10px}
+  .btns .btn{flex:1;font-size:17px;padding:15px 10px}
+  .btn.alt{background:transparent;border:2px solid #0F7A5C;color:#4fd1a5;padding:13px 8px}
+  .btn.alt:active{background:#0d1c17}
   .note{color:#9fb3ab;font-size:13px;text-align:center;margin:8px 0 20px}
   .steps{background:#0d1c17;border:1px solid #1a2f28;border-radius:10px;margin:0 0 24px}
   .step{padding:14px 16px;border-top:1px solid #1a2f28}
@@ -31,21 +35,24 @@
   <h1>Washington Spirit 2027 Schedule</h1>
   <p class="sub">All 30 matches with kickoff times (ET), venues and where to watch.</p>
 
-  <a class="btn" id="subscribe" href="spirit-2027.ics">Add to my calendar</a>
-  <p class="note">Subscribes your calendar, so time changes update automatically.</p>
+  <div class="btns">
+    <a class="btn" id="subscribe" href="spirit-2027.ics">Subscribe</a>
+    <a class="btn alt" href="spirit-2027.ics" download="Washington Spirit 2027.ics">Download</a>
+  </div>
+  <p class="note"><b>Subscribe</b> stays up to date when times change. <b>Download</b> adds the games once.</p>
 
   <div class="steps">
     <div class="step">
       <h2>iPhone, iPad or Mac</h2>
-      <p>Tap <b>Add to my calendar</b>, then <b>Subscribe</b>.</p>
+      <p>Tap <b>Subscribe</b>, then <b>Subscribe</b> again to confirm. Or tap <b>Download</b>, then <b>Add All</b>.</p>
     </div>
     <div class="step">
       <h2>Google Calendar (Android or computer)</h2>
-      <p><a id="gcal" href="https://calendar.google.com/calendar/r/settings/addbyurl">Open Google Calendar</a> and tap <b>Add</b>. It shows up in the Android app automatically.</p>
+      <p><a id="gcal" href="https://calendar.google.com/calendar/r/settings/addbyurl">Open Google Calendar</a> and tap <b>Add</b> to subscribe. It shows up in the Android app automatically. To add the games once instead, download the file on a computer and use Settings → Import &amp; export.</p>
     </div>
     <div class="step">
       <h2>Outlook or anything else</h2>
-      <p><a href="spirit-2027.ics" download="Washington Spirit 2027.ics">Download the .ics file</a> and open it, or copy this link to subscribe: <span id="url">spirit-2027.ics</span></p>
+      <p>Tap <b>Download</b> and open the file, or subscribe with this link: <span id="url">spirit-2027.ics</span></p>
     </div>
   </div>
 
