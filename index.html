@@ -11,21 +11,53 @@
   *{box-sizing:border-box;margin:0}
   body{background:#07110e;color:#f2f2f2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;padding:24px 16px 48px}
   main{max-width:760px;margin:0 auto}
-  .btn{display:block;text-align:center;background:#0F7A5C;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px;border-radius:10px;margin:0 0 10px}
+  h1{font-size:24px;line-height:1.2;margin:0 0 4px}
+  .sub{color:#9fb3ab;font-size:15px;margin:0 0 20px}
+  .btn{display:block;text-align:center;background:#0F7A5C;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px;border-radius:10px}
   .btn:active{background:#0c6249}
-  .hint{color:#9fb3ab;font-size:14px;line-height:1.5;margin:0 0 20px}
-  .hint b{color:#f2f2f2}
+  .note{color:#9fb3ab;font-size:13px;text-align:center;margin:8px 0 20px}
+  .steps{background:#0d1c17;border:1px solid #1a2f28;border-radius:10px;margin:0 0 24px}
+  .step{padding:14px 16px;border-top:1px solid #1a2f28}
+  .step:first-child{border-top:0}
+  .step h2{font-size:15px;margin:0 0 4px}
+  .step p{color:#c4d1cc;font-size:14px;line-height:1.5}
+  .step a{color:#4fd1a5}
   img{width:100%;height:auto;border-radius:10px;display:block}
   footer{color:#6f7f79;font-size:13px;margin-top:18px;line-height:1.5}
 </style>
 </head>
 <body>
 <main>
-  <a class="btn" href="spirit-2027.ics" download="Washington Spirit 2027.ics">Download calendar (.ics)</a>
-  <p class="hint">All 30 matches with kickoff times (ET), venues and where to watch.<br>
-  <b>iPhone:</b> tap the button, then <b>Add All</b>. <b>Android/desktop:</b> open the downloaded file, or import it in Google Calendar under Settings → Import.</p>
+  <h1>Washington Spirit 2027 Schedule</h1>
+  <p class="sub">All 30 matches with kickoff times (ET), venues and where to watch.</p>
+
+  <a class="btn" id="subscribe" href="spirit-2027.ics">Add to my calendar</a>
+  <p class="note">Subscribes your calendar, so time changes update automatically.</p>
+
+  <div class="steps">
+    <div class="step">
+      <h2>iPhone, iPad or Mac</h2>
+      <p>Tap <b>Add to my calendar</b>, then <b>Subscribe</b>.</p>
+    </div>
+    <div class="step">
+      <h2>Google Calendar (Android or computer)</h2>
+      <p><a id="gcal" href="https://calendar.google.com/calendar/r/settings/addbyurl">Open Google Calendar</a> and tap <b>Add</b>. It shows up in the Android app automatically.</p>
+    </div>
+    <div class="step">
+      <h2>Outlook or anything else</h2>
+      <p><a href="spirit-2027.ics" download="Washington Spirit 2027.ics">Download the .ics file</a> and open it, or copy this link to subscribe: <span id="url">spirit-2027.ics</span></p>
+    </div>
+  </div>
+
   <img src="spirit-2027-schedule.png" alt="Washington Spirit 2027 schedule: 30 matches with dates, opponents, kickoff times and TV">
   <footer>Times and broadcasts subject to change. Aug 7 at Kansas City and Aug 21 at Gotham don't have kickoff times yet. Unofficial fan-made schedule, not affiliated with the Washington Spirit or the NWSL.</footer>
 </main>
+<script>
+  var ics = new URL('spirit-2027.ics', location.href).href;
+  var webcal = ics.replace(/^https?:/, 'webcal:');
+  document.getElementById('subscribe').href = webcal;
+  document.getElementById('gcal').href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(webcal);
+  document.getElementById('url').textContent = ics;
+</script>
 </body>
 </html>
